@@ -37,7 +37,7 @@ and on the JVM ([directories-jvm](https://github.com/dirs-dev/directories-jvm)).
 Add the library as a dependency to your project by inserting
 
 ```toml
-dirs = "5.0"
+dirs = "6.0"
 ```
 
 into the `[dependencies]` section of your Cargo.toml file.
@@ -167,6 +167,10 @@ cargo build --target=x86_64-unknown-redox
 ```
 
 ## Changelog
+
+### 6
+
+- Update `dirs-sys` dependency to `0.5.0`, which in turn updates `windows-sys` dependency to `0.59.0`.
 
 ### 5
 
