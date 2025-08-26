@@ -27,8 +27,8 @@ Other platforms are also supported; they use the Linux conventions.
 The minimal required version of Rust is 1.13 except for Redox, where the minimum Rust version
 depends on the [`redox_users`](https://crates.io/crates/redox_users) crate.
 
-It's mid-level sister library, _directories_, is available for Rust ([directories-rs](https://github.com/dirs-dev/directories-rs))
-and on the JVM ([directories-jvm](https://github.com/dirs-dev/directories-jvm)).
+It's mid-level sister library, _directories_, is available for Rust ([directories-rs](https://codeberg.org/dirs/directories-rs))
+and on the JVM ([directories-jvm](https://codeberg.org/dirs/directories-jvm)).
 
 ## Usage
 
@@ -77,7 +77,7 @@ dirs::executable_dir();
 - The _dirs_ library is a low-level crate designed to provide the paths to standard directories
   as defined by operating systems rules or conventions.<br/>
   If your requirements are more complex, e. g. computing cache, config, etc. paths for specific
-  applications or projects, consider using [directories](https://github.com/dirs-dev/directories-rs)
+  applications or projects, consider using [directories](https://codeberg.org/dirs/directories-rs)
   instead.
 - This library does not create directories or check for their existence. The library only provides
   information on what the path to a certain directory _should_ be.<br/>
@@ -100,7 +100,7 @@ dirs::executable_dir();
 ## Features
 
 **If you want to compute the location of cache, config or data directories for your own application or project,
-use `ProjectDirs` of the [directories](https://github.com/dirs-dev/directories-rs) project instead.**
+use `ProjectDirs` of the [directories](https://codeberg.org/dirs/directories-rs) project instead.**
 
 | Function name      | Value on Linux/Redox                                                   | Value on Windows                  | Value on macOS                              |
 |--------------------| ---------------------------------------------------------------------- |-----------------------------------| ------------------------------------------- |
@@ -147,9 +147,9 @@ Please take this table with a grain of salt: a different crate might very well b
 - Lin: Linux support
 - Mac: macOS support
 - Win: Windows support
-- Base: Supports [generic base directories](https://github.com/dirs-dev/directories-rs#basedirs)
-- User: Supports [user directories](https://github.com/dirs-dev/directories-rs#userdirs)
-- Proj: Supports [project-specific base directories](https://github.com/dirs-dev/directories-rs#projectdirs)
+- Base: Supports [generic base directories](https://codeberg.org/dirs/directories-rs#basedirs)
+- User: Supports [user directories](https://codeberg.org/dirs/directories-rs#userdirs)
+- Proj: Supports [project-specific base directories](https://codeberg.org/dirs/directories-rs#projectdirs)
 - Conv: Follows naming conventions of the operating system it runs on
 
 ## Build
@@ -187,7 +187,7 @@ cargo build --target=x86_64-unknown-redox
 ### 3
 
 - **BREAKING CHANGE** The behavior of `config_dir` on macOS has been adjusted
-  (thanks to [everyone involved](https://github.com/dirs-dev/directories-rs/issues/62)):
+  (thanks to [everyone involved](https://codeberg.org/dirs/directories-rs/issues/62)):
   - The existing `config_dir` function has been changed to return the `Application Support`
     directory on macOS, as suggested by Apple documentation.
   - The behavior of the `config_dir` function on non-macOS platforms has not been changed.
