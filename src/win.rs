@@ -10,7 +10,7 @@ pub fn config_local_dir() -> Option<PathBuf> { dirs_sys::known_folder_local_app_
 pub fn data_dir()         -> Option<PathBuf> { dirs_sys::known_folder_roaming_app_data() }
 pub fn data_local_dir()   -> Option<PathBuf> { dirs_sys::known_folder_local_app_data() }
 pub fn executable_dir()   -> Option<PathBuf> { None }
-pub fn preference_dir()   -> Option<PathBuf> { dirs_sys::known_folder_local_app_data() }
+pub fn preference_dir()   -> Option<PathBuf> { dirs_sys::known_folder_roaming_app_data() }
 pub fn runtime_dir()      -> Option<PathBuf> { None }
 pub fn state_dir()        -> Option<PathBuf> { None }
 
