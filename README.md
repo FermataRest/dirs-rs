@@ -38,7 +38,7 @@ and on the JVM ([directories-jvm](https://codeberg.org/dirs/directories-jvm)).
 Add the library as a dependency to your project by inserting
 
 ```toml
-dirs = "6.0"
+dirs = "7.0"
 ```
 
 into the `[dependencies]` section of your Cargo.toml file.
@@ -168,6 +168,13 @@ cargo build --target=x86_64-unknown-redox
 ```
 
 ## Changelog
+
+### 7
+
+- **BREAKING CHANGE** Fix `preference_dir` on Windows to use `data_dir` (`RoamingAppData`) instead of `data_local_dir` (`LocalAppData`).
+  This reflects the documentation and is in line with the `directories` crate. (Contributed by @cloone8 in #69, thank you!)  
+  Existing code using `preference_dir` on Windows should be reviewed when updating to this version
+  to determine whether a migration code path to pick up the old location is required.
 
 ### 6
 
