@@ -25,21 +25,21 @@ mod mac;
 #[cfg(any(target_os = "macos", target_os = "ios"))]
 use mac as sys;
 
-#[cfg(target_arch = "wasm32")]
+#[cfg(target_family = "wasm")]
 mod wasm;
-#[cfg(target_arch = "wasm32")]
+#[cfg(target_family = "wasm")]
 use wasm as sys;
 
 #[cfg(not(any(
     target_os = "windows",
     target_os = "macos", target_os = "ios",
-    target_arch = "wasm32"
+    target_family = "wasm"
 )))]
 mod lin;
 #[cfg(not(any(
     target_os = "windows",
     target_os = "macos", target_os = "ios",
-    target_arch = "wasm32"
+    target_family = "wasm"
 )))]
 use lin as sys;
 
